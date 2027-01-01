@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Připomínač pro Windows</title><link rel="icon" href="assets/bell.svg"><link rel="stylesheet" href="style.css"></head>
+<body><main><div class="sky" id="home"><canvas aria-hidden="true"></canvas>
+<header><a class="brand" href="#home"><img src="assets/bell.svg" alt=""><span data-en="Reminder">Připomínač</span></a>
+<nav id="links"><a href="#funkce" data-en="Features">Funkce</a><a href="#vzhled" data-en="Themes">Vzhledy</a><a href="#navod" data-en="Guide">Návod</a><a href="#novinky" data-en="What's new">Novinky</a><a href="#kontakt" data-en="Contact">Kontakt</a></nav>
+<button id="lang" aria-label="English / Čeština"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg><span data-en="CZ">EN</span></button>
+<button class="heart" data-open="support"><svg viewBox="0 0 24 24"><path d="M12 21 3 12C-3 5 7-1 12 6c5-7 15-1 9 6Z"/></svg><span data-en="Support development">Podpořit vývoj</span></button>
+<button id="menu" aria-expanded="false" aria-controls="links" aria-label="Menu">☰</button></header>
+<div class="hero wrap"><div class="copy">
+<div class="badge"><i></i><span data-en="Free for Windows 11">Zdarma pro Windows 11</span></div>
+<h1><span data-en="Never forget">Na nic důležitého</span><br><em data-en="what matters.">nezapomeň.</em></h1>
+<p data-en="Birthdays, appointments or a quick shopping trip. Reminder lets you know right on your desktop, even when you’re offline.">Připomínač tě na počítači upozorní na schůzku, narozeniny i balíček k vyzvednutí. I&nbsp;bez internetu.</p>
+<a class="download" href="https://drive.google.com/file/d/1hG_jd5No3JdaryUxOXAGkwpMYNKFyd2K/view" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 4l9-1.3v8.4H1zm11-1.6L23 1v10.1H12zM1 13h9v8.4L1 20zm11 0h11v10l-11-1.4z"/></svg><span data-en="Download for Windows">Stáhnout pro Windows</span><svg viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></a>
+<small data-en="Version 3.20  ·  64.4 MB  ·  64-bit  ·  No installation">Verze 3.20  ·  64,4 MB  ·  64 bitů  ·  Bez instalace</small>
+</div>
+<div class="preview" id="vzhled">
+<button class="shot" data-open="zoom"><img id="screen" src="assets/csdarkmain.png" alt="Připomínač"><span>⤢</span></button>
+<div class="themes"><button data-theme="dark" aria-pressed="true"><i></i><span data-en="Dark">Tmavý</span></button><button data-theme="light"><i></i>Ice Glass</button><button data-theme="vicecity"><i></i>Vice City</button><button data-theme="win98"><i></i>Retro 98</button></div>
+</div></div></div>
+<section class="wrap" id="funkce"><div class="kicker" data-en="Features">Funkce</div>
+<h2 data-en="A little help every day">Každý den o starost míň</h2>
+<div id="cards"></div></section>
+<div class="pale"><section class="wrap lower"><div id="navod"><div class="kicker" data-en="Quick guide">Rychlý návod</div><h2 data-en="Your first reminder">První připomenutí</h2><ol id="steps"></ol></div>
+<div id="novinky"><div class="kicker" data-en="What's new">Novinky</div><h2 data-en="Version 3.20">Verze 3.20</h2>
+<p data-en="Choose Retro 98, switch languages and manage reminders directly from the tray preview. If an existing file conflicts with an update, you can now download it again.">Vyzkoušej Retro 98, přepni jazyk a spravuj úlohy přímo z náhledu nad zvonkem. Pokud při aktualizaci narazíš na soubor stejného názvu s jiným obsahem, můžeš aktualizaci stáhnout znovu.</p>
+<p data-en="The gallery previews version 3.22. The download still points to the published version 3.20.">Galerie ukazuje připravovanou verzi 3.22. Ke stažení je zatím vydání 3.20.</p>
+<button class="text" data-open="license" data-en="License terms →">Licenční podmínky →</button></div></section></div>
+<section id="kontakt" class="wrap"><div class="kicker" data-en="Contact">Kontakt</div><h2 data-en="Questions or feedback?">Máš dotaz nebo nápad?</h2>
+<a class="mail" href="mailto:pumprlik2026@gmail.com">pumprlik2026@gmail.com</a></section>
+<footer class="wrap"><span>© 2027 Karel Němec</span><button data-open="license" data-en="License">Licence</button><button data-open="support" data-en="Support development">Podpořit vývoj</button><a href="#home" data-en="Back to top ↑">Nahoru ↑</a></footer>
+</main>
+<dialog id="zoom"><button class="x" aria-label="Zavřít / Close">×</button><img id="large" alt=""></dialog>
+<dialog id="support"><button class="x" aria-label="Zavřít / Close">×</button><h2 data-en="Support development">Podpořit vývoj</h2>
+<p data-en="Scan the Czech payment QR code in your banking app and choose an amount in CZK. Contributions are optional and all features are free.">Načti QR kód v bankovní aplikaci a zvol si částku v Kč. Příspěvek je dobrovolný a všechny funkce zůstávají zdarma.</p>
+<img src="assets/support.png" width="245" height="245" alt="QR Platba"><strong>Karel Němec</strong><br>670100-2201942052/6210</dialog>
+<dialog id="license"><button class="x" aria-label="Zavřít / Close">×</button><h2 data-en="License">Licence</h2><div id="terms"></div><strong>© 2027 Karel Němec · Freeware</strong></dialog>
+<script src="landscape.js"></script><script src="site.js"></script></body></html>
+
