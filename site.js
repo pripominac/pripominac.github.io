@@ -8,7 +8,7 @@ const features=[
 ['M3 11a9 9 0 1 1 2 7M3 5v6h6M12 7v6l4 2','Historie na 30 dní','30-day history','Smazal jsi úlohu omylem? V Historii ji můžeš vrátit zpátky do plánu.','Accidentally deleted a reminder? Restore it to your schedule from History.'],
 ['M12 2l9 4v6q0 6-9 10Q3 18 3 12V6zM8 12l3 3 5-6','Automatické zálohy','Automatic backups','Program uchovává sedm denních záloh na počítači. Pro přesun na jiný počítač využij export do ZIP.','Seven daily backups stay on your computer. Export a ZIP file to move your reminders to another PC.']]
 const steps=[
-['Stáhni soubor EXE z Disku Google a ulož ho do vlastní složky, třeba v Dokumentech.','Download the EXE from Google Drive and save it in its own folder, for example in Documents.'],
+['Stáhni soubor EXE z GitHubu a ulož ho do vlastní složky, třeba v Dokumentech.','Download the EXE from GitHub and save it in its own folder, for example in Documents.'],
 ['Spusť Připomínač a klikni na + Přidat. Vyplň název, datum a čas.','Open Reminder and click + Add. Enter a title, date and time.'],
 ['Vyber zvuk, případně opakování, a klikni na Uložit.','Choose a sound, set up any repeats and click Save.'],
 ['Okno můžeš skrýt do lišty. Aby program upozornil včas, nech ho běžet a počítač zapnutý.','Hide the window in the tray. Keep the app running and your PC awake for on-time alerts.']]
