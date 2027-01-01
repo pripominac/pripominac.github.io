@@ -15,6 +15,7 @@ const steps=[
 const terms=[
 ['Připomínač můžeš zdarma používat doma i ve firmě bez časového omezení. Všechny funkce jsou dostupné i bez příspěvku.','You may use Reminder free of charge at home or at work without a time limit. All features are available without a contribution.'],
 ['Nezměněný program včetně této licence můžeš bezplatně šířit i na softwarových portálech. K prodeji programu potřebuješ souhlas autora.','You may share the unmodified program with this license free of charge, including on software download sites. Selling the program requires the author’s permission.'],
+['Bez předchozího písemného souhlasu autora není dovoleno program upravovat, distribuovat jeho pozměněné verze, odstraňovat označení autorství ani vydávat program nebo jeho části za vlastní dílo. Výjimkou jsou případy povolené zákonem.','Without prior written permission from the author, you may not modify the program, distribute modified versions, remove authorship credits or claim the program or any part of it as your own work. Exceptions permitted by law apply.'],
 ['Součásti třetích stran mají vlastní licence. Tato licence neomezuje práva, která ti zaručuje zákon.','Third-party components have their own licenses. This license does not limit your statutory rights.']]
 function showTheme(t){
  theme=t
